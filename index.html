@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Happy Birthday, Gloria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Caveat:wght@500;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="floating-layer" id="floatingLayer"></div>
+<canvas id="fireworksCanvas"></canvas>
+
+<div class="stage">
+
+  <section class="scene active" data-scene="postcard">
+    <div class="scene-inner">
+      <div class="eyebrow">A small card, sent your way</div>
+      <div class="postcard">
+        <div class="stamp">
+          <span class="leaf">🍁</span>
+          <span class="stamp-label">CANADA</span>
+        </div>
+        <div class="postmark"><span>HAPPY<br>BIRTHDAY</span></div>
+
+        <div class="message-side">
+          <p class="script-greeting">Happy Birthday, Gloria!</p>
+          <p class="message-body">I hope you have the best time of your life today — and that this year brings you every bit of the warmth you've always given others.</p>
+          <p class="signoff">With gratitude,<br>your Vietnamese son</p>
+        </div>
+
+        <div class="address-side">
+          <div class="addr-to">To</div>
+          <div class="addr-name">Gloria Spafford</div>
+          <div class="addr-loc">🍁 Canada</div>
+        </div>
+      </div>
+
+      <div class="scene-nav">
+        <button class="scene-btn" data-target="journal">Open the journal →</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" data-scene="journal">
+    <div class="scene-inner">
+      <div class="journal-heading">
+        <div class="journal-eyebrow">from us to you</div>
+        <h2 class="journal-title">A Little Journal, Just for You</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="stop">
+          <div class="stop-tape"></div>
+          <div class="stop-icon">🔑</div>
+          <div class="stop-label">The Day I hop in</div>
+          <p class="stop-text">You handed it over to me with a bright smile, and that's all it took for this place to feel like home. I just realized you have such a strong tone of voice that I thought you were mad, but that's just your way.</p>
+        </div>
+        <div class="stop">
+          <div class="stop-tape"></div>
+          <div class="stop-icon">☕</div>
+          <div class="stop-label">The way you care</div>
+          <p class="stop-text">Your genuine concern surprised me; you were very hospitable and treated me like your own child.</p>
+        </div>
+        <div class="stop">
+          <div class="stop-tape"></div>
+          <div class="stop-icon">🍽️</div>
+          <div class="stop-label">Through Every dishes</div>
+          <p class="stop-text">Through everything you cooked for me, It's very good, and I really love your spaghetti with bacon!</p>
+        </div>
+        <div class="stop">
+          <div class="stop-tape"></div>
+          <div class="stop-icon">🎂</div>
+          <div class="stop-label">Today, It's your big day</div>
+          <p class="stop-text">I just want to say it back: thank you, Gloria. Happy birthday! 🎉</p>
+        </div>
+      </div>
+
+      <div class="scene-nav">
+        <button class="scene-btn" data-target="postcard">← Previous</button>
+        <button class="scene-btn" data-target="closing">Final Wishes →</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene scene--centered" data-scene="closing">
+    <div class="scene-inner">
+      <p class="footer-line">Happy Birthday, Gloria 🍁</p>
+      <p class="footer-sub">Made with gratitude</p>
+      <div class="scene-nav">
+        <button class="scene-btn firework-btn" id="fireworkBtn">🎉 Click me</button>
+        <button class="scene-btn" data-target="postcard">↺ Again</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="progress" id="progressDots"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
